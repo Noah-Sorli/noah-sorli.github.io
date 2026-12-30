@@ -160,17 +160,19 @@ nav button#active {
 }
 footer {
 	display: flex;
-	flex-direction: row;            /* copy et contact côte à côte */
-	justify-content: space-between; /* copy à gauche, contact à droite */
-	align-items: center;            /* alignés verticalement */
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
 	color: var(--white);
 	background-color: transparent;
 	background-image: url("images/bottom_2.svg");
-	background-size: cover;
+	background-size: 100% auto;     /* largeur pleine, hauteur proportionnelle : rien n'est recadré */
 	background-position: bottom center;
 	background-repeat: no-repeat;
+	min-height: 7.2vw;              /* hauteur de l'image pour une boîte de 104vw */
 	margin: 0vh -2vw;
 	padding: 1vh 1vw;
+	box-sizing: border-box;
 }
 
 footer .copy {
