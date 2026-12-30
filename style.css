@@ -249,6 +249,24 @@ nav .burger-wrapper #burger.open .burger-bar:nth-child(3) {
   	
 }
 
+.lien-propre-foot {
+	color: var(--white);
+	font-family: 'Varela Round';
+	cursor: pointer;
+	text-decoration: none;
+	background: linear-gradient(120deg, #A5C7D6 0%, #ADD0E0 100%);
+	border-radius: 4px;
+  	padding: 2px 4px;
+	background-size: 100% 0.2em;
+  	background-repeat: no-repeat;
+  	background-position: 0 88%;
+  	transition: background-size 0.1s ease-in;
+}
+.lien-propre-foot:hover {
+	background-size: 100% 100%;
+  	
+}
+
 .video {
 	display: flex;
 	justify-content: center;
