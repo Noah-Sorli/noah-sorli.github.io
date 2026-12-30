@@ -164,7 +164,7 @@ footer {
 	flex-direction: column; /* copy à gauche (on va centrer avec flex) et contact à droite */
 	align-items: center;
 	color: var(--white);
-	background-color: #40B0CC; /* Pas de bande de couleur derrière les bulles */
+	background-color: transparent; /* Pas de bande de couleur derrière les bulles */
 	background-image: url("images/bottom_2.svg");
 	background-size: cover; /* Étire sur toute la largeur en gardant les proportions */
 	background-position: bottom center;
@@ -174,11 +174,13 @@ footer {
 }
 
 footer .copy {
-	margin: 5vh 0 -1vh 0;
+	margin: 5vh 0 -2vh 0;
 	text-align: center;
+	color: var(--white);
 	
 }
 footer .contact {
+	color: var(--white);
 	display: flex;
 	flex-direction: row;
 	flex-wrap: wrap;
