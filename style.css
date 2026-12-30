@@ -158,27 +158,32 @@ nav button:hover{
 nav button#active {
 	color: var(--grey);
 }
+
 footer {
 	display: flex;
 	flex-direction: row;
 	justify-content: space-between;
-	align-items: center;
+	align-items: flex-end;          /* copy et contact alignés en bas */
 	color: var(--white);
 	background-color: transparent;
 	background-image: url("images/bottom_2.svg");
-	background-size: 100% auto;     /* largeur pleine, hauteur proportionnelle : rien n'est recadré */
+	background-size: 100% auto;
 	background-position: bottom center;
 	background-repeat: no-repeat;
-	min-height: 7.2vw;              /* hauteur de l'image pour une boîte de 104vw */
+	min-height: 7.2vw;
 	margin: 0vh -2vw;
 	padding: 1vh 1vw;
 	box-sizing: border-box;
 }
 
 footer .copy {
-	margin: 0;                      /* on enlève les marges verticales qui décalaient le bloc */
-	text-align: left;               /* texte aligné à gauche */
+	margin: 0;
+	text-align: left;
 	color: var(--white);
+}
+
+footer .copy p {
+	margin: 0;
 }
 
 footer .contact {
@@ -193,7 +198,6 @@ footer .contact {
 footer .contact p {
 	margin: 0.3vh 0;
 }
-
 
 nav .burger-wrapper #burger {
   display: none; /* masqué par défaut (on ne le voit pas sur ordi) */
