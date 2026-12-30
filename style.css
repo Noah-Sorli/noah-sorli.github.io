@@ -158,15 +158,15 @@ nav button:hover{
 nav button#active {
 	color: var(--grey);
 }
-
 footer {
 	display: flex;
-	flex-direction: column; /* copy à gauche (on va centrer avec flex) et contact à droite */
-	align-items: center;
+	flex-direction: row;            /* copy et contact côte à côte */
+	justify-content: space-between; /* copy à gauche, contact à droite */
+	align-items: center;            /* alignés verticalement */
 	color: var(--white);
-	background-color: transparent; /* Pas de bande de couleur derrière les bulles */
+	background-color: transparent;
 	background-image: url("images/bottom_2.svg");
-	background-size: cover; /* Étire sur toute la largeur en gardant les proportions */
+	background-size: cover;
 	background-position: bottom center;
 	background-repeat: no-repeat;
 	margin: 0vh -2vw;
@@ -174,11 +174,11 @@ footer {
 }
 
 footer .copy {
-	margin: 5vh 0 -2vh 0;
-	text-align: center;
+	margin: 0;                      /* on enlève les marges verticales qui décalaient le bloc */
+	text-align: left;               /* texte aligné à gauche */
 	color: var(--white);
-	
 }
+
 footer .contact {
 	display: flex;
 	flex-direction: row;
@@ -186,11 +186,10 @@ footer .contact {
 	justify-content: flex-end;
 	gap: 10px;
 	margin-left: auto;
-	color: var(--white);
 }
+
 footer .contact p {
-	color: var(--white);
-    margin: 0.3vh 0;   /* supprime les marges par défaut */
+	margin: 0.3vh 0;
 }
 
 
