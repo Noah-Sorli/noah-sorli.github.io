@@ -180,15 +180,16 @@ footer .copy {
 	
 }
 footer .contact {
-	color: var(--white);
 	display: flex;
 	flex-direction: row;
 	flex-wrap: wrap;
 	justify-content: flex-end;
 	gap: 10px;
 	margin-left: auto;
+	color: var(--white);
 }
 footer .contact p {
+	color: var(--white);
     margin: 0.3vh 0;   /* supprime les marges par défaut */
 }
 
